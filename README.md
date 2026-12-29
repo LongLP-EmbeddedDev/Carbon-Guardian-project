@@ -4,6 +4,16 @@ Hệ thống giám sát chất lượng không khí sử dụng ESP32, cảm bi�
 
 Đồ án phục vụ mục đích học tập và demo. Cảm biến dòng MQ phù hợp cho giám sát tương đối, không thay thế thiết bị đo khí đã hiệu chuẩn công nghiệp.
 
+## Hình ảnh dự án
+
+### Sản phẩm
+
+![Sản phẩm Carbon Guardian](image/product.png)
+
+### Thành viên nhóm
+
+![Thành viên nhóm Carbon Guardian](image/group.png)
+
 ## Tính năng
 
 - Đọc dữ liệu từ 2 cảm biến khí (MQ-7, MQ-2)
@@ -100,4 +110,16 @@ Ví dụ log đầu ra:
 - Cảnh báo nhiều cấp độ (WARN: beep chậm, DANGER: beep nhanh)
 - Bổ sung cảm biến nhiệt độ/độ ẩm để bù trừ sai số
 - Nút recalibrate trực tiếp trên mạch
+
+## Thành viên
+
+| Họ và tên | Mã số sinh viên |
+|---|---|
+| Ly Phu Long | SE204980 |
+| Nguyen Manh Cuong | SE203218 |
+| Nguyen Quang Huy | SE201769 |
+| Trinh Dang Khoa | SE203770 |
+| Pham Hoang An | SE204327 |
+| Nguyen Thanh Lam | SE203876 |
+| Do Quang Viet Bach | SE203212 |
 
